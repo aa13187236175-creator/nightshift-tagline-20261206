@@ -6,7 +6,7 @@ Entry for a make.fun one-liner bounty.
 
 import os
 
-LINE = "Nightshift measures real x402 agent payments on-chain and publishes its corrections in public."
+LINE = "Nightshift counts real x402 agent payments on-chain — and corrects its numbers in public."
 
 
 def main():
